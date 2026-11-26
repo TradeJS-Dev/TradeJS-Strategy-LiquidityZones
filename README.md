@@ -1,6 +1,9 @@
 # @tradejs/strategy-liquidity-zones
 
-TradeJS strategy plugin providing `LiquidityZones`.
+LiquidityZones marks areas around recent highs and lows. It looks for a
+reaction when price returns to one of those areas.
+
+[See examples and configuration in the TradeJS Marketplace](https://tradejs.dev/marketplace/liquidity-zones).
 
 ## Strategy overview
 

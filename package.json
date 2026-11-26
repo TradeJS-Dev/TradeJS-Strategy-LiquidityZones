@@ -1,7 +1,7 @@
 {
   "name": "@tradejs/strategy-liquidity-zones",
   "version": "3.0.5",
-  "description": "Swing-liquidity zone strategy with count or volume filters, sweep and reclaim reactions, and zone-based risk controls for TradeJS.",
+  "description": "LiquidityZones marks areas around recent highs and lows.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
   "engines": {
